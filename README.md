@@ -9,6 +9,20 @@ After streaming starts, the phone can be locked and its display remains off. A f
 > [!IMPORTANT]
 > This project creates an **OBS Media Source**. It does not install a system-wide DirectShow virtual-camera driver for Zoom, Teams, or browser applications. You can use OBS Virtual Camera afterward if another application needs the composed OBS output.
 
+## Screenshots
+
+### Android app and live camera preview
+
+![PocoCam Android app streaming a 720p60 camera preview over USB](https://cdn-uploads.huggingface.co/production/uploads/6345bd89fe134dfd7a0dba40/HaqVjgu6ZCJADerbqsUs2.jpeg)
+
+*The native Android app provides resolution and frame-rate controls, live encoder statistics, camera switching, and screen-off guidance.*
+
+### USB relay console
+
+![PocoCam Python USB relay showing 4K30 and 720p60 stream statistics](https://cdn-uploads.huggingface.co/production/uploads/6345bd89fe134dfd7a0dba40/UFhbV5Z_uIHmUGkKVq2uO.png)
+
+*The Python relay detects each selected mode and reports frame rate, bitrate, HTTP clients, and measured video-to-PC latency.*
+
 ## Data path
 
 ```text

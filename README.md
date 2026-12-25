@@ -1,3 +1,72 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Use an Android Phone as an OBS Studio Webcam Over USB, up to 4K
+
+**PocoCam sends your Android phone camera to OBS Studio through a USB cable at 720p, 1080p or 4K, with no Wi-Fi, no account and the phone screen off.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **Made for SECourses Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use it in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
+PocoCam is an Android app with a small Python relay for Windows, made by SECourses. The phone encodes the camera picture in hardware, the relay passes it to OBS Studio as a Media Source, and the PC does not encode it again.
+
+It fits course recordings, screen tutorials and live streams where a phone camera gives a better picture than a webcam. The ready APK, both launchers and the source code are in this repository.
+
+## What you get
+
+- 720p, 1080p or 4K at 30 or 60 FPS, when the chosen lens offers that mode
+- About 91 ms from phone to PC at 720p60, measured on a POCO F7
+- The phone can be locked while it streams, which lowers heat and battery use
+- No root, no cloud service and no system-wide driver
+- OBS settings, microphone sync and troubleshooting are explained step by step below
+
+## 📖 Guides on furkangozukara.com
+
+- [Software Engineering Full Course: Requirements, Design, Testing & Delivery (14 Lectures)](https://furkangozukara.com/playlists/software-engineering-full-course-requirements-design-testing-delivery/): Learn software engineering with this free 14-lecture full course: requirements, UML-style modeling, software architecture, Git and code review, testing.
+- [Best Local Video Upscaler in 2026: A Topaz Video AI Alternative for Your PC](https://furkangozukara.com/guides/best-local-video-upscaler-topaz-alternative/): Looking for a Topaz Video AI alternative? See the best local video upscaler options for PC, which to pick for video or images, VRAM needs and installers.
+- [Remove Background With AI Locally for Free: Photos and Video](https://furkangozukara.com/guides/remove-background-ai-locally-birefnet/): Free offline background removal with BiRefNet on your own GPU or CPU, tested on Windows: steps for photos, folders and video, which model, VRAM and speed.
+
+## 🧩 Related SECourses apps and posts
+
+- **[SECourses Cutout Studio V1: AI Background Remover & Motion Capture](https://www.patreon.com/posts/121679760)**: SECourses Cutout Studio V1.0 removes backgrounds from pictures and video and turns videos of people into FBX, BVH and Unreal Engine 5 motion capture. ([guide](https://furkangozukara.com/apps/secourses-cutout-studio-v1-ai-background-remover-motion-capture/))
+- **[SECourses Upscaler Pro: SeedVR2 & FlashVSR+ Video and Image Upscaler](https://www.patreon.com/posts/150202809)**: SECourses Upscaler Pro turns low-resolution videos and images into sharp 1080p, 2K and 4K results with nine AI engines in one standalone app. ([guide](https://furkangozukara.com/apps/secourses-upscaler-pro-seedvr2-flashvsr-video-and-image-upscaler/))
+- **[Whisper-WebUI Premium: Fast Speech to Text Transcription App, 1-Click](https://www.patreon.com/posts/145395299)**: Whisper-WebUI Premium turns video or audio into subtitles in 100 languages; its INT8 engine transcribed a 1 hour 29 minute lecture in 32 seconds. ([guide](https://furkangozukara.com/apps/whisper-webui-premium-fast-speech-to-text-transcription-app-1-click/))
+
+## ❓ Questions and answers
+
+**How do I use my Android phone as a webcam in OBS Studio with a USB cable?**
+
+Enable USB debugging on the phone, run `install_and_run.bat` on the PC, tap Start in PocoCam, then add a Media Source in OBS with the input `udp://127.0.0.1:5600` and the format `mpegts`.
+
+**Does it work in Zoom or Teams?**
+
+PocoCam makes an OBS Media Source, not a system webcam. Start the OBS Virtual Camera to send the OBS picture to Zoom, Teams or a browser.
+
+**Can the phone screen stay off while it streams?**
+
+Yes. Start the stream, wait for `LIVE over USB`, then press the power button. The camera and the encoder keep running.
+
+**Does PocoCam send sound?**
+
+No. Add your microphone in OBS and set a sync offset. The steps are in the microphone section below.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # Phone to OBS Studio as Webcam
 
 Use an Android phone as a selectable 720p, 1080p, or 4K camera source in OBS Studio over a USB cable, at either 30 or 60 FPS when the selected lens exposes that mode.
